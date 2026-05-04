@@ -104,3 +104,32 @@ The peer-discovery tool.
 ## 🔒 Security & Optimization
 *   **Session Management**: Strictly controlled access to dashboards and profiles; unauthenticated users are automatically redirected to `login.jsp`.
 *   **Optimized Queries**: Minimal database overhead by performing complex ranking calculations within SQL rather than in Java memory.
+
+## 🔮 Future Enhancements
+*   **Cloud Migration:** Shifting image storage to **Cloudinary** or **AWS S3**.
+Since your **ProgTrack** project is a data-driven performance tracker for students, your future enhancements should focus on **social competition**, **automation**, and **advanced analytics**.
+
+Here is a structured list of enhancements tailored to the current logic of your project:
+
+---
+
+## 🚀 Future Enhancements
+
+*   **Gamification Engine:** Implementing a "Badges & Achievements" system to reward users for consistent daily streaks and hitting high-score milestones.
+*   **AI Performance Insights:** Integrating Machine Learning to analyze historical score trends and provide personalized suggestions for improving productivity.
+*   **Social Challenges:** Enabling users to create "Private Leagues" or "Duels" where friends can compete head-to-head over a specific time period.
+*   **Calendar Integration:** Syncing the activity log with Google Calendar or Outlook to automatically track time spent on scheduled academic tasks.
+*   **Push Notification System:** Using WebSockets (Socket.io) to send real-time alerts when a user is overtaken on the leaderboard or when a daily goal is met.
+*   **Advanced Export Options:** Allowing students to export their monthly performance reports as professionally formatted PDF or Excel files for academic portfolios.
+*   **Mobile Companion App:** Developing a Flutter or React Native mobile application to enable quick "on-the-go" activity entry via mobile widgets.
+*   **Dark Mode Toggle:** Enhancing the UI/UX with a persistent theme switcher to allow users to toggle between the current Midnight Slate and a high-contrast Light Mode.
+
+---
+
+### Author
+**Jagannath Padhi**  
+*Java Full Stack Developer*
+
+---
+
+*Feel free to star ⭐ this repository if you find it helpful!*
