@@ -33,6 +33,8 @@ The entry point of the application designed to convert visitors into users.
 *   **Features**: Hero section with smooth scroll, About section detailing the project philosophy, and a feature grid highlighting Priority Scoring and Trend Analysis.
 *   **UI**: High-contrast typography with Font Awesome integration.
 
+<img width="1901" height="869" alt="Landing Page" src="https://github.com/user-attachments/assets/f0ce2330-fd23-46c0-abeb-743acaa7f1f0" />
+
 ### 2. User Dashboard (dashboard.jsp)
 The central hub for data visualization.
 *   **Purpose**: Provides an at-a-glance view of current standings and historical data.
@@ -41,15 +43,22 @@ The central hub for data visualization.
     *   **Grid System**: Weekly, Monthly, and Yearly breakdown cards.
     *   **Custom Lookup**: AJAX-powered search for specific dates or months without page reloads.
 
+<img width="1919" height="863" alt="User Dashboard" src="https://github.com/user-attachments/assets/ffa207b4-282c-4676-9305-3260a2649c59" />
+<img width="1919" height="865" alt="User Dashboard" src="https://github.com/user-attachments/assets/d7c71f32-024e-4ce7-bcf9-94109cbae6da" />
+
 ### 3. Daily Progress Entry (daily_progress_entry.jsp)
 The primary data-input interface.
 *   **Purpose**: To record daily time investments.
 *   **Features**: Dynamic dropdown fetching user-defined activities, an animated toggle form, and a "Live Progress" table showing current day entries.
 
+<img width="1917" height="850" alt="Daily Progress Entry" src="https://github.com/user-attachments/assets/3c235661-adf7-465a-a3c5-cd9fa10abfe0" />
+
 ### 4. Activity Management (activity_entry.jsp)
 Where the "Intelligent Scoring" begins.
 *   **Purpose**: Allows users to define custom activities and assign weights.
 *   **Features**: Input fields for "Priority (1-10)" and "Base Value." These parameters feed directly into the backend algorithm to calculate weighted performance scores.
+
+<img width="1919" height="867" alt="Activity Management" src="https://github.com/user-attachments/assets/7f32ed66-a6a1-4505-8de4-8441802baddc" />
 
 ### 5. Global Leaderboard (leaderboard.jsp)
 The competitive social layer of the app.
@@ -57,16 +66,29 @@ The competitive social layer of the app.
 *   **Technical Highlight**: Uses the SQL `RANK() OVER (ORDER BY SUM(total_score) DESC)` function to ensure accurate standings even when scores are tied.
 *   **UI**: Custom rank badges (Crowns for #1) and a sleek table layout.
 
+<img width="1918" height="846" alt="Global Leaderboard" src="https://github.com/user-attachments/assets/ec4b5cea-d6dd-4e4e-b5e0-79d34f8f5193" />
+
 ### 6. User Profile (profile.jsp & other-profile.jsp)
 Personalized data summaries.
 *   **Purpose**: Shows comprehensive user details and global standing.
 *   **Features**: Displays "Global Standing" prominently, alongside user-specific metadata like College Name and Email.
 *   **Redirection Logic**: Smart servlets ensure that if a user searches for themselves, they are redirected to their own editable profile, while searching for others leads to a "View-Only" profile.
 
+## User Profile
+<img width="1919" height="1079" alt="User Profile0" src="https://github.com/user-attachments/assets/b1b69da8-ad86-4618-acc3-afc16e0b0e36" />
+
+## Other User Profile
+<img width="1919" height="1079" alt="Other User Profile" src="https://github.com/user-attachments/assets/6560eb2b-8e1f-49ef-a918-430e97ac827a" />
+
 ### 7. Search Interface (search-user.jsp)
 The peer-discovery tool.
 *   **Purpose**: To find other developers and students on the platform.
 *   **Features**: Horizontal animated user cards. If no search has been performed, it displays a friendly "Welcome" state prompting the user to explore the community.
+
+<img width="1919" height="1079" alt="Search Interface" src="https://github.com/user-attachments/assets/1c51bd51-b461-4e00-9a28-de2c58befda4" />
+
+<img width="1918" height="1079" alt="Search Result Interface" src="https://github.com/user-attachments/assets/7b72c136-cda9-47f3-b1d8-5c7c68cb6407" />
+
 
 ---
 
