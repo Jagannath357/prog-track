@@ -1,0 +1,27 @@
+# Eclipse metadata
+.metadata/
+.bin/
+.settings/
+.loadpath
+.project
+.classpath
+
+# VS Code metadata
+.vscode/
+
+# Compiled Java files
+*.class
+bin/
+build/
+target/
+
+# Server and Temp files
+.metadata/.plugins/org.eclipse.wst.server.core/
+tmp*/
+work/
+*.log
+
+# Local configuration (e.g., DB passwords)
+# It is better to use environment variables for these
+config.properties
+.env
